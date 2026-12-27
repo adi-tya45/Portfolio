@@ -11,13 +11,13 @@ export const portfolioData = {
       "I'm a Computer Science (Data Science) undergrad who likes building from the ground up—whether that's a full-stack React + Node app, a LightGBM pipeline for Kaggle, or grinding DSA in C++.",
       "Outside of code, I'm active in my college's Entrepreneurship Cell (E-Cell) and Debate Society (DebSoc), shoot moody low-exposure mobile photography, and run a sarcastic movie-commentary channel on the side."
     ],
-    // TODO: Replace with your actual links & contact info
+
     links: {
-      email: "your.email@example.com",
-      github: "https://github.com/YOUR_USERNAME",
-      linkedin: "https://linkedin.com/in/YOUR_USERNAME",
-      kaggle: "https://kaggle.com/YOUR_USERNAME",
-      leetcode: "https://leetcode.com/u/YOUR_USERNAME",
+      email: "adityatilaksharma@gmail.com",
+      github: "https://github.com/adi-tya45",
+      linkedin: "https://www.linkedin.com/in/aditya-tilak-sharma-04827b30a/",
+      kaggle: "https://www.kaggle.com/adityasharmacseds1",
+      leetcode: "https://leetcode.com/u/25_CSDS_0009/",
       resumeUrl: "/resume.pdf",
     },
   },
@@ -66,7 +66,7 @@ export const portfolioData = {
         "Led the student team through SIH 2026 internal screening",
         "Automated quiz generation tailored to domain-specific skill gaps",
       ],
-      github: "https://github.com/YOUR_USERNAME/statguru", // TODO
+      github: "https://github.com/adi-tya45/statguru",
       demo: "", // TODO: Add live link or leave empty
     },
     {
@@ -81,7 +81,7 @@ export const portfolioData = {
         "Mobile-first interface designed for clarity and fast loading",
         "Structured symptom guidance and preventive health workflows",
       ],
-      github: "https://github.com/YOUR_USERNAME/swasthya-saarthi", // TODO
+      github: "https://github.com/adi-tya45/swasthya-saarthi",
       demo: "",
     },
     {
@@ -96,7 +96,7 @@ export const portfolioData = {
         "End-to-end full-stack architecture deployed under hackathon constraints",
         "Clean dark-mode UI with real-time streak updates",
       ],
-      github: "https://github.com/YOUR_USERNAME/abtalks", // TODO
+      github: "https://github.com/adi-tya45/abtalks",
       demo: "",
     },
     {
@@ -111,7 +111,7 @@ export const portfolioData = {
         "Consistent top-tier leaderboard scores (89, 93, 98)",
         "Reusable preprocessing and cross-validation notebooks",
       ],
-      github: "https://kaggle.com/YOUR_USERNAME", // TODO
+      github: "https://www.kaggle.com/adityasharmacseds1",
       demo: "",
     },
   ],
